@@ -1,0 +1,14 @@
+{
+  "name": "aternos-24-7-online-bot",
+  "version": "1.0.0",
+  "description": "A lightweight Node.js Minecraft bot that keeps your server online and rotates through a list of bots.",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "author": "Rudra Sarkar",
+  "license": "MIT",
+  "dependencies": {
+    "mineflayer": "^4.39.0"
+  }
+}
