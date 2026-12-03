@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="assets/banner.png" alt="Aternos Bot - Keep Your Aternos Server Online 24/7!" width="600">
+</p>
+
 #  Aternos 24/7 Online Bot
 # Minecraft Chunk & Auto-Sleep Bot
 
