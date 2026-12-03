@@ -2,9 +2,6 @@
   <img src="assets/banner.png" alt="Aternos Bot - Keep Your Aternos Server Online 24/7!" width="600">
 </p>
 
-#  Aternos 24/7 Online Bot
-# Minecraft Chunk & Auto-Sleep Bot
-
 <p align="center">
   <a href="https://github.com/Rudra-Sarkarr/Aternos-24-7-Online-Bot/stargazers">
     <img src="https://img.shields.io/github/stars/Rudra-Sarkarr/Aternos-24-7-Online-Bot?style=for-the-badge&color=yellow" alt="GitHub stars">
