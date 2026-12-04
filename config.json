@@ -104,7 +104,7 @@
     "BlueNugget_100"
   ],
   "auth": "offline",
-  "version": false,
+  "version": 1.26.3,
   "reconnectDelayMs": 10000,
   "rotateIntervalMs": 1200000,
   "switchDelayMs": 3000
